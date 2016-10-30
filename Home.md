@@ -32,7 +32,7 @@ http://www.bplus.com.tw/ExtenderBoard/B31.html
   Each of mentioned modules (reader and forwarder) is placed in a separate directory and has its own Makefile.  
   The procedure of compiling and flashing firmware is the same for both modules and will be described based on the SIM forwarder part.  
   To get the simlabTrace repository:  
-    `git clone https://github.com/tieto/simlabTrace.git`
+    `git clone https://github.com/kamwar/simlabTrace.git`
   
   **1. Getting GNU Toolchain for ARM**  
   We need a GNU ARM toolchain to compile our firmware.  
