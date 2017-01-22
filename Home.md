@@ -25,8 +25,8 @@ http://www.bplus.com.tw/ExtenderBoard/B31.html
 
 ### Getting the firmware
 #### Download pre-compiled firmware
-  + SIM forwarder, version: 1.0 (link) 
-  + SIM reader, version: 1.0 (link)  
+  + [SIM forwarder, version: 1.0](https://github.com/kamwar/simlabTrace/wiki/res/bin/sim_forwarder-simtrace-at91sam7s128-flash_dfu.bin) 
+  + [SIM reader, version: 1.0] (https://github.com/kamwar/simlabTrace/wiki/res/bin/sim_reader-simtrace-at91sam7s128-flash_dfu.bin)  
 
 #### Building the firmware (under Linux)
   Each of mentioned modules (reader and forwarder) is placed in a separate directory and has its own Makefile.  
